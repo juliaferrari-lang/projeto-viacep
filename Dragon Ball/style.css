@@ -1,0 +1,109 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #f6dcdc;
+  padding: 20px;
+}
+
+.cartao-formulario {
+  width: 100%;
+  max-width: 460px;
+  padding: 20px;
+  background: #ffffff;
+  border: 3px solid #700646;
+  border-radius: 10px;
+}
+
+.cartao-formulario h2 {
+  color: #3e2cfd6c;
+  text-align: center;
+  margin-bottom: 6px;
+}
+
+.instrucao {
+  color: #000000;
+  text-align: center;
+  margin-bottom: 14px;
+  font-size: 0.82rem;
+}
+
+label {
+  display: block;
+  color: #172554;
+  font-size: 0.82rem;
+  font-weight: bold;
+  margin-bottom: 3px;
+}
+
+input {
+  width: 100%;
+  padding: 7px 10px;
+  margin-bottom: 9px;
+  border: 1px solid #000000;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  outline: none;
+}
+
+input[readonly] {
+  background: #e0f2fe;
+  color: #475569;
+  cursor: not-allowed;
+}
+
+.linha-busca,
+.linha-dupla {
+  display: flex;
+  gap: 10px;
+}
+
+.linha-busca {
+  margin-bottom: 3px;
+}
+
+.linha-dupla > div {
+  flex: 1;
+}
+
+#foto-personagem {
+  display: block;
+  width: 150px;
+  height: 200px;
+  object-fit: contain;
+  margin: 10px auto;
+}
+
+#foto-personagem[hidden] {
+  display: none;
+}
+
+#botao-buscar {
+  padding: 7px 16px;
+  background: #199812;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.botao-sucesso {
+  width: 100%;
+  padding: 9px;
+  background: #18a128;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
